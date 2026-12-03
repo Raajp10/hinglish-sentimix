@@ -6,6 +6,7 @@ Run:  python -m demo.app        (add --share on Colab for a public link)
 from __future__ import annotations
 
 import argparse
+import json
 import sys
 from pathlib import Path
 
@@ -30,7 +31,11 @@ EXAMPLES = [
 def load_all():
     models = {}
     for d in sorted(p for p in MODEL_DIR.glob("*") if (p / "config.json").exists()):
-        tok = AutoTokenizer.from_pretrained(d)
+        kw = {}  # saved dirs hold tokenizer.json (fast tokenizer) with the training settings baked in
+        cfg = json.loads((d / "tokenizer_config.json").read_text()) if (d / "tokenizer_config.json").exists() else {}
+        if isinstance(cfg.get("extra_special_tokens"), list):  # saved by a newer transformers; older ones need a dict
+            kw["extra_special_tokens"] = {}
+        tok = AutoTokenizer.from_pretrained(d, **kw)
         m = AutoModelForSequenceClassification.from_pretrained(d).eval()
         models[d.name] = (tok, m)
     if not models:
