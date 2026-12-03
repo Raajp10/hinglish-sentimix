@@ -1,0 +1,79 @@
+{
+  "val": {
+    "epoch": 2,
+    "train_loss": 0.7145483148971777,
+    "weighted_f1": 0.6336974453590086,
+    "macro_f1": 0.6388810366170353,
+    "accuracy": 0.6363333333333333,
+    "f1_negative": 0.6670108415074858,
+    "f1_neutral": 0.5500945179584121,
+    "f1_positive": 0.699537750385208,
+    "precision_negative": 0.6170009551098377,
+    "precision_neutral": 0.5890688259109311,
+    "precision_positive": 0.705699481865285,
+    "recall_negative": 0.7258426966292135,
+    "recall_neutral": 0.5159574468085106,
+    "recall_positive": 0.6934826883910387
+  },
+  "test": {
+    "weighted_f1": 0.7064899759442723,
+    "macro_f1": 0.7101499731284554,
+    "accuracy": 0.7063333333333334,
+    "f1_negative": 0.736228813559322,
+    "f1_neutral": 0.6264288980338363,
+    "f1_positive": 0.7677922077922078,
+    "precision_negative": 0.7034412955465587,
+    "precision_neutral": 0.6301747930082797,
+    "precision_positive": 0.798918918918919,
+    "recall_negative": 0.7722222222222223,
+    "recall_neutral": 0.6227272727272727,
+    "recall_positive": 0.739
+  },
+  "config": {
+    "model": "ourbert",
+    "hf_id": "/content/drive/MyDrive/hinglish-sentimix/results/pretrained/ourbert",
+    "lr": 2e-05,
+    "epochs": 2,
+    "seed": 43,
+    "normalize": false,
+    "batch_size": 32,
+    "max_len": 128,
+    "warmup": 0.1,
+    "weight_decay": 0.01,
+    "train_seconds": 111.30334663391113,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.8753469427218612,
+        "weighted_f1": 0.5909813736514686,
+        "macro_f1": 0.5997801926660892,
+        "accuracy": 0.6073333333333333,
+        "f1_negative": 0.6525301204819277,
+        "f1_neutral": 0.45222222222222225,
+        "f1_positive": 0.6945882352941176,
+        "precision_negative": 0.5713080168776371,
+        "precision_neutral": 0.6056547619047619,
+        "precision_positive": 0.6456692913385826,
+        "recall_negative": 0.7606741573033707,
+        "recall_neutral": 0.3608156028368794,
+        "recall_positive": 0.7515274949083504
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.7145483148971777,
+        "weighted_f1": 0.6336974453590086,
+        "macro_f1": 0.6388810366170353,
+        "accuracy": 0.6363333333333333,
+        "f1_negative": 0.6670108415074858,
+        "f1_neutral": 0.5500945179584121,
+        "f1_positive": 0.699537750385208,
+        "precision_negative": 0.6170009551098377,
+        "precision_neutral": 0.5890688259109311,
+        "precision_positive": 0.705699481865285,
+        "recall_negative": 0.7258426966292135,
+        "recall_neutral": 0.5159574468085106,
+        "recall_positive": 0.6934826883910387
+      }
+    ]
+  }
+}

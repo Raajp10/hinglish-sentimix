@@ -9,3 +9,9 @@ results/tiny_bert/
 results/runs/tiny_bert*/
 results/sweep/tiny_bert.json
 .venv/
+
+.DS_Store
+/Milestone1_Group7.*
+/run_gpu.ipynb
+/run_ourbert.ipynb
+.gradio/

@@ -1,0 +1,9 @@
+cmi_bucket,split,negative,neutral,positive,n
+mono (0),val,37.3,37.8,24.9,201
+low (0-20],val,35.9,35.2,29.0,1246
+medium (20-35],val,28.2,37.9,33.9,883
+high (>35),val,17.8,41.6,40.6,670
+mono (0),test,34.9,42.1,23.1,195
+low (0-20],test,36.4,34.0,29.6,1296
+medium (20-35],test,26.5,39.0,34.6,865
+high (>35),test,20.3,37.3,42.4,644

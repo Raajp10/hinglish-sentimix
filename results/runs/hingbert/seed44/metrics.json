@@ -1,0 +1,63 @@
+{
+  "val": {
+    "epoch": 1,
+    "train_loss": 0.7939236393461677,
+    "weighted_f1": 0.6615677884041012,
+    "macro_f1": 0.6666180991480114,
+    "accuracy": 0.663,
+    "f1_negative": 0.6981029810298103,
+    "f1_neutral": 0.5826843792945487,
+    "f1_positive": 0.7190669371196755,
+    "precision_negative": 0.6743455497382199,
+    "precision_neutral": 0.6028436018957346,
+    "precision_positive": 0.7161616161616161,
+    "recall_negative": 0.7235955056179775,
+    "recall_neutral": 0.5638297872340425,
+    "recall_positive": 0.7219959266802444
+  },
+  "test": {
+    "weighted_f1": 0.7390175558660063,
+    "macro_f1": 0.7421011615886887,
+    "accuracy": 0.7383333333333333,
+    "f1_negative": 0.757975797579758,
+    "f1_neutral": 0.6654676258992805,
+    "f1_positive": 0.8028600612870276,
+    "precision_negative": 0.7505446623093682,
+    "precision_neutral": 0.6583629893238434,
+    "precision_positive": 0.8204592901878914,
+    "recall_negative": 0.7655555555555555,
+    "recall_neutral": 0.6727272727272727,
+    "recall_positive": 0.786
+  },
+  "config": {
+    "model": "hingbert",
+    "hf_id": "l3cube-pune/hing-bert",
+    "lr": 3e-05,
+    "epochs": 1,
+    "seed": 44,
+    "normalize": false,
+    "batch_size": 32,
+    "max_len": 128,
+    "warmup": 0.1,
+    "weight_decay": 0.01,
+    "train_seconds": 43.98075318336487,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.7939236393461677,
+        "weighted_f1": 0.6615677884041012,
+        "macro_f1": 0.6666180991480114,
+        "accuracy": 0.663,
+        "f1_negative": 0.6981029810298103,
+        "f1_neutral": 0.5826843792945487,
+        "f1_positive": 0.7190669371196755,
+        "precision_negative": 0.6743455497382199,
+        "precision_neutral": 0.6028436018957346,
+        "precision_positive": 0.7161616161616161,
+        "recall_negative": 0.7235955056179775,
+        "recall_neutral": 0.5638297872340425,
+        "recall_positive": 0.7219959266802444
+      }
+    ]
+  }
+}

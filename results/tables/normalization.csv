@@ -1,2 +1,4 @@
 model,wF1_without,wF1_with_norm,delta,bootstrap_95ci_low,bootstrap_95ci_high,p_delta_le_0
 TF-IDF + LR,68.02,68.42,0.4,-0.24,1.04,0.125
+mBERT,69.17,69.89,0.71,-0.05,1.78,0.03
+IndicBERT,64.68,67.41,2.73,0.46,2.84,0.004

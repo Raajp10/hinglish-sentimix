@@ -1,0 +1,9 @@
+category,count,percent_of_tweets
+label noise,19,19.0
+neutral-vs-negative boundary,19,19.0
+sarcasm/irony,18,18.0
+needs world/political context,17,17.0
+other,9,9.0
+non-standard spelling,7,7.0
+emoji/hashtag-only signal,6,6.0
+mixed sentiment,5,5.0

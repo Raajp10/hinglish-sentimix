@@ -65,12 +65,12 @@ python scripts/make_tiny_model.py && python -m src.train --model results/tiny_be
 - [x] Normalization dictionary (65 seed + ~300 mined; ~3% of tokens changed)
 - [x] Baseline: TF-IDF+LR **test wF1 68.0** (val 61.8); +norm 68.4 (Δ +0.4, 95% CI [-0.2, +1.0], not significant)
 - [x] train.py / sweep.py smoke-tested with tiny model (CPU); analyze.py runs end-to-end on baseline runs
-- [ ] GPU: sweep + 3 seeds for 4 transformers (use notebooks/run_gpu.ipynb on Colab T4 / Kaggle P100)
-- [ ] Normalization experiment on weakest transformer
-- [ ] `python -m src.analyze` with all runs
-- [ ] Manual error review: humans fill `error_category` in results/error_review/to_annotate.csv (≈100 rows), then `--tally`
-- [ ] Final report + slides (docs/report_outline.md)
-- [ ] Optional: demo
+- [x] GPU: sweep + 3 seeds for 4 transformers (use notebooks/run_gpu.ipynb on Colab T4 / Kaggle P100)
+- [x] Normalization experiment on weakest transformer
+- [x] `python -m src.analyze` with all runs
+- [~] Manual error review: `suggested_category` pre-filled by Claude (draft tally in report 7.4); humans fill `error_category` in results/error_review/to_annotate.csv (≈100 rows), then `--tally`
+- [~] Final report + slides drafted: docs/report.md, docs/slides.md (needs team review + export to PDF/PPTX)
+- [x] Optional: demo
 
 Observation to explain in the report: test scores run ~6 points above val for the baseline. Val and test
 come from different collection batches; report both and don't treat the gap as a bug.

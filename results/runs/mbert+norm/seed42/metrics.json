@@ -1,0 +1,79 @@
+{
+  "val": {
+    "epoch": 2,
+    "train_loss": 0.7527667382312695,
+    "weighted_f1": 0.6092340915389859,
+    "macro_f1": 0.6149432700062546,
+    "accuracy": 0.6126666666666667,
+    "f1_negative": 0.6441025641025641,
+    "f1_neutral": 0.5160057333970377,
+    "f1_positive": 0.684721512519162,
+    "precision_negative": 0.5924528301886792,
+    "precision_neutral": 0.5595854922279793,
+    "precision_positive": 0.6871794871794872,
+    "recall_negative": 0.7056179775280899,
+    "recall_neutral": 0.4787234042553192,
+    "recall_positive": 0.6822810590631364
+  },
+  "test": {
+    "weighted_f1": 0.6950500704915289,
+    "macro_f1": 0.6989144633719325,
+    "accuracy": 0.6956666666666667,
+    "f1_negative": 0.7239392352016762,
+    "f1_neutral": 0.6080074487895717,
+    "f1_positive": 0.7647967061245496,
+    "precision_negative": 0.6848364717542121,
+    "precision_neutral": 0.6230916030534351,
+    "precision_positive": 0.7879109225874867,
+    "recall_negative": 0.7677777777777778,
+    "recall_neutral": 0.5936363636363636,
+    "recall_positive": 0.743
+  },
+  "config": {
+    "model": "mbert",
+    "hf_id": "bert-base-multilingual-cased",
+    "lr": 3e-05,
+    "epochs": 2,
+    "seed": 42,
+    "normalize": true,
+    "batch_size": 32,
+    "max_len": 128,
+    "warmup": 0.1,
+    "weight_decay": 0.01,
+    "train_seconds": 110.52289628982544,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.9286436759988675,
+        "weighted_f1": 0.6008782386777166,
+        "macro_f1": 0.6050438453018216,
+        "accuracy": 0.6006666666666667,
+        "f1_negative": 0.6133190118152524,
+        "f1_neutral": 0.5246636771300448,
+        "f1_positive": 0.6771488469601677,
+        "precision_negative": 0.5874485596707819,
+        "precision_neutral": 0.530852994555354,
+        "precision_positive": 0.6976241900647948,
+        "recall_negative": 0.6415730337078651,
+        "recall_neutral": 0.5186170212765957,
+        "recall_positive": 0.6578411405295316
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.7527667382312695,
+        "weighted_f1": 0.6092340915389859,
+        "macro_f1": 0.6149432700062546,
+        "accuracy": 0.6126666666666667,
+        "f1_negative": 0.6441025641025641,
+        "f1_neutral": 0.5160057333970377,
+        "f1_positive": 0.684721512519162,
+        "precision_negative": 0.5924528301886792,
+        "precision_neutral": 0.5595854922279793,
+        "precision_positive": 0.6871794871794872,
+        "recall_negative": 0.7056179775280899,
+        "recall_neutral": 0.4787234042553192,
+        "recall_positive": 0.6822810590631364
+      }
+    ]
+  }
+}

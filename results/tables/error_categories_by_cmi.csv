@@ -1,0 +1,9 @@
+cat,high (>35),low (0-20],medium (20-35],mono (0)
+emoji/hashtag-only signal,1,1,3,1
+label noise,4,7,7,1
+mixed sentiment,1,1,1,2
+needs world/political context,2,11,2,2
+neutral-vs-negative boundary,5,7,6,1
+non-standard spelling,0,2,5,0
+other,3,5,1,0
+sarcasm/irony,3,11,4,0

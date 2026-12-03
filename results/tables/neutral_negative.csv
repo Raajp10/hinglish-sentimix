@@ -1,3 +1,12 @@
 model,tag,neg_predicted_as_neu,neu_predicted_as_neg,neg_predicted_as_pos,pos_predicted_as_neg,neu_predicted_as_pos,pos_predicted_as_neu
 TF-IDF + LR,tfidf_lr,0.192,0.235,0.044,0.045,0.201,0.215
 TF-IDF + LR + norm,tfidf_lr+norm,0.187,0.228,0.048,0.047,0.196,0.217
+mBERT,mbert,0.209,0.242,0.036,0.049,0.177,0.189
+mBERT + norm,mbert+norm,0.214,0.225,0.033,0.041,0.162,0.214
+XLM-R,xlmr,0.228,0.205,0.038,0.029,0.171,0.189
+IndicBERT,indicbert,0.24,0.322,0.023,0.06,0.14,0.256
+IndicBERT + norm,indicbert+norm,0.28,0.232,0.023,0.047,0.139,0.257
+HingBERT,hingbert,0.214,0.186,0.017,0.027,0.15,0.188
+Ours: mBERT+TAPT,ourbert-tapt,0.217,0.237,0.033,0.04,0.155,0.229
+Ours: mBERT+Hinglish MLM,ourbert,0.189,0.25,0.027,0.039,0.155,0.207
+HingMBERT (L3Cube),hingmbert,0.201,0.186,0.018,0.028,0.132,0.206

@@ -1,4 +1,4 @@
-Sample: 100 test tweets misclassified by the best transformer (TF-IDF + LR),
+Sample: 100 test tweets misclassified by the best transformer (HingMBERT (L3Cube)),
 stratified by gold label x CMI bucket. Fill `error_category` with ONE of
 (use `a; b` only if two clearly apply):
 

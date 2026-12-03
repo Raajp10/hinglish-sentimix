@@ -2,7 +2,7 @@
 
 CS 52570 (NLP), Purdue University Northwest, Group 7: Raaj Patel, Amartya Mishra.
 
-Benchmarks TF-IDF+LR, mBERT, XLM-R, IndicBERT and HingBERT on SemEval-2020 Task 9 (SentiMix Hinglish),
+Benchmarks TF-IDF+LR, mBERT, XLM-R, IndicBERT, HingBERT and HingMBERT (plus our own continued-pretraining mBERT) on SemEval-2020 Task 9 (SentiMix Hinglish),
 with error analysis by Code-Mixing Index, length and class, plus a spelling-normalization experiment.
 
 ## Quickstart
@@ -27,9 +27,28 @@ Demo: `python -m demo.app`
 - Tuning on validation only: LR ∈ {1, 2, 3, 5}e-5, up to 4 epochs, seed 42. Best config re-run with seeds 42/43/44, mean ± std on test.
 - Metrics: weighted F1 (official), macro F1, per-class F1. Normalization Δ with a paired bootstrap 95% CI.
 
-## Results
-See `results/tables/main_results.md` and `results/figures/`. Baseline TF-IDF+LR: **68.0** test weighted F1
-(official mBERT baseline 65.4; best 2020 system 75.0).
+## Results (test weighted F1, mean ± std over seeds 42/43/44)
+
+| Model | Test wF1 | Val wF1 |
+|---|---|---|
+| TF-IDF + LR | 68.0 | 61.8 |
+| mBERT | 69.2 ± 0.5 | 61.4 |
+| XLM-R | 70.9 ± 0.3 | 62.4 |
+| IndicBERT | 64.7 ± 2.5 | 58.1 |
+| IndicBERT + norm | 67.4 ± 0.7 | 60.1 |
+| HingBERT | 73.6 ± 0.6 | 66.2 |
+| Ours: mBERT + Hinglish MLM (55k tweets) | 70.4 ± 0.3 | 63.1 |
+| **HingMBERT (L3Cube)** | **74.0 ± 0.2** | 66.2 |
+
+Official SentiMix mBERT baseline 65.4; best 2020 system 75.0. Full table: `results/tables/main_results.md`;
+figures: `results/figures/`; report: `docs/report.md`; slides: `docs/slides.md`.
+
+Key findings: Hinglish-pretrained models lead by ~3 points; every model does *better* on heavily code-mixed
+tweets (they are mostly positive); neutral vs negative is the main confusion; normalization only helps the
+weakest model (IndicBERT +2.7, 95% CI [0.5, 2.8]); our 55k-tweet MLM closes ~25% of the mBERT→HingMBERT gap.
+
+Our own Hinglish BERT: `notebooks/run_ourbert.ipynb` (`python -m src.mlm_pretrain`).
+Extra figure: `python scripts/label_by_cmi.py`.
 
 ## Layout
 See `CLAUDE.md`.
