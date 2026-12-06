@@ -19,7 +19,7 @@ python -m src.sweep --models mbert xlmr indicbert hingbert --save_model
 python -m src.sweep --models <weakest> --stage final --norm_models <weakest>
 python -m src.analyze
 ```
-Demo: `./run_demo.sh` (or `python -m demo.app`; needs torch, transformers, gradio, sentencepiece and models in `results/models/`; first load of 7 models can take several minutes)
+Demo: `./run_demo.sh` (or `python -m demo.app`; needs torch, transformers, gradio, sentencepiece and models in `results/models/`; first load of 7 models can take several minutes). See [demo setup and usage](demo/README.md).
 
 ## Protocol
 - Splits: official train / validation / test. 2,783 train tweets duplicated in val/test (or within train) are removed →

@@ -8,5 +8,5 @@ scipy
 pandas>=2.0
 numpy
 matplotlib
-gradio               # optional: demo only
+gradio>=6.31.0,<7     # optional: demo UI (tested with 6.31.0)
 gdown                # optional: HingCorpus download for src.mlm_pretrain
