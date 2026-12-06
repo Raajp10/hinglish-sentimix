@@ -1,5 +1,4 @@
-# Final report outline (fill numbers ONLY from results/tables)
-
+# Final report outline
 **Title:** Lost in Code-Mixing? Benchmarking Multilingual Transformers on Hinglish Sentiment Analysis
 **Team:** Raaj Patel (lead), Amartya Mishra — CS 52570, Group 7
 
